@@ -1,0 +1,20 @@
+{
+  "id": "bruh",
+  "name": "bruh",
+  "description": "buthhhhh",
+  "creator": "shalvasss",
+  "avatar": "./images/avatar.png",
+  "storeImage": "./images/banner.png",
+  "lastUpdated": 1765873267,
+  "sources": [
+    {
+      "id": "shaloms",
+      "name": "shaloms ",
+      "description": "bithcessss",
+      "thumbnail": "./images/shaloms-thumbnail.png",
+      "type": "json",
+      "downloadUrl": "./data/shaloms.json",
+      "itemCount": 5
+    }
+  ]
+}
